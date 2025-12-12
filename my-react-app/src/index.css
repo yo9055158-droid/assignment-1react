@@ -1,0 +1,37 @@
+.active {
+  background-color: #1ABC9C !important;
+  border-radius: 5px;
+}
+h2{
+  position: relative;
+  display: inline-block;
+  padding-bottom: 20px;
+}
+
+h2::before,h2::after {
+  content: "";
+  position: absolute;
+  top: 90%;
+  width: 80px;
+  height: 4px;
+  background-color: white;
+}
+
+h2::before {
+  left: 50%;
+  transform: translateX(-120%);
+}
+
+h2::after {
+  right: 50%;
+  transform: translateX(120%);
+}
+
+
+h2 span {
+  position: absolute;
+  top: calc(90% - 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 17px;
+}

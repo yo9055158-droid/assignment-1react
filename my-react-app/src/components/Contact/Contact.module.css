@@ -1,0 +1,9 @@
+.padding{
+padding-bottom: 10rem;
+}
+.color{
+  color:#2C3E50;
+}
+.bg_h2::before,.bg_h2::after {
+    background-color: #2C3E50;
+}
